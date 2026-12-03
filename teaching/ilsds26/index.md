@@ -83,3 +83,4 @@ Practical Examples will serve as a capstone to the course, where students will e
 - [Assignment 1](https://github.com/AppliedMachineLearning-Lab/ilsds_WS2026/raw/refs/heads/main/Assignment_1_ILSDS_WS26.pdf.zip)
     - [Dataset: Train_Face_Data_Sample](https://github.com/AppliedMachineLearning-Lab/ilsds_WS2026/raw/refs/heads/main/Train_Face_Data_Sample.zip)
 - [Assignment 2](https://github.com/AppliedMachineLearning-Lab/ilsds_WS2026/raw/refs/heads/main/Assignment_2_ILSDS_WS26.pdf.zip)
+    - [Dataset: Train_Face_Retrieval_and_Profiling](https://github.com/AppliedMachineLearning-Lab/ilsds_WS2026/raw/refs/heads/main/Train_Face_Retrieval_and_Profiling.zip)
