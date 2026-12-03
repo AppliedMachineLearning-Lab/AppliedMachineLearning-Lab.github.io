@@ -9,6 +9,8 @@ description: Winter Semester 2026/2027
 
 ## News
 
+- **03/12/2026:** The dataset for Assignment 2 is online. You can download it under [Assignments](#assignments).
+- **03/12/2026:** The Introduction to Machine Learning lecture slides have been updated. Please download the latest version under [Lecture Slides](#lecture-slides).
 - **26/11/2026:** The Lecture+ "Introduction to NLP" has been moved from 10.12.2026 to 03.12.2026. See the updated [Course Schedule](#course-schedule).
 - **20/11/2026:** Assignment 2 is online. You can download it under [Assignments](#assignments). The submission deadline is 16.12.2026 at 20:59 (CET).
 - **20/11/2026:** The Mathematical Cores lecture slides have been updated. Please download the latest version under [Lecture Slides](#lecture-slides).
@@ -72,7 +74,7 @@ Practical Examples will serve as a capstone to the course, where students will e
 
 - [Introduction](https://github.com/AppliedMachineLearning-Lab/ilsds_WS2026/raw/refs/heads/main/ILSDS_WS26_Part_1_Intro.pdf.zip)
 - [Mathematical Cores (updated)](https://github.com/AppliedMachineLearning-Lab/ilsds_WS2026/raw/refs/heads/main/ILSDS_WS26_Part_2_MathCores.pdf.zip)
-- [Introduction to Machine Learning](https://github.com/AppliedMachineLearning-Lab/ilsds_WS2026/raw/refs/heads/main/ILSDS_WS26_Part_3_MachineLearningIntro.pdf.zip)
+- [Introduction to Machine Learning (updated)](https://github.com/AppliedMachineLearning-Lab/ilsds_WS2026/raw/refs/heads/main/ILSDS_WS26_Part_3_MachineLearningIntro.pdf.zip)
 
 ### Lecture+
 
