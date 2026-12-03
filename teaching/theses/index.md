@@ -61,10 +61,7 @@ This list of topics is organized by the mentor that is offering to supervise the
     - Mandatory reading before contacting: *SynCED-EnDe 2025: A Synthetic and Curated English-German Dataset for Critical Error Detection in Machine Translation* by Chopra et al., *Multi-Hall-SA: A Cross-lingual Benchmark for Multi-Type Hallucination Detection in Low-Resource South African Languages* by Ralethe and Buys, *Do LLM Hallucination Detectors Suffer from Low-Resource Effect?* by Datta et al.     
 
 #### Tobias Deußer
-- **Constrained Entity Decoding with Diffusion Models**
-    - Mandatory reading before contacting: *Large Language Diffusion Models* by Nie et al., *Informed Named Entity Recognition Decoding for Generative Language Models* by Deußer et al., *Diffusion-LM Improves Controllable Text Generation* by Li et al.
-- **Cultural and Contextual Dimensions in Pseudoanonymisation**
-    - Mandatory reading before contacting: *Resource-Efficient Anonymization of Textual Data via Knowledge Distillation from Large Language Models* by Deußer et al., *A survey on current trends and recent advances in text anonymization* by Deußer et al.
+- Currently at capacity: not taking on new thesis students at the moment. 
 
 #### Hossam Elsafty
 - Currently at capacity: not taking on new thesis students at the moment. New topics will be listed again in June 2027.
