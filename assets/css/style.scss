@@ -503,3 +503,94 @@ a.pub-tag-venue:hover {
 .course-news ul {
   margin-bottom: 0;
 }
+
+/* Workshop schedule table */
+.main-content table.schedule {
+  display: table;
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0 2rem 0;
+  font-size: 0.95rem;
+  word-break: normal;
+}
+
+.main-content table.schedule th,
+.main-content table.schedule td {
+  padding: 0.55rem 0.9rem;
+  border: none;
+  border-bottom: 1px solid #e0e0e0;
+  vertical-align: top;
+  text-align: left;
+}
+
+.main-content table.schedule thead th {
+  background: #005baa;
+  color: #fff;
+  font-weight: 600;
+}
+
+.main-content table.schedule .time {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  color: #555;
+  width: 1%;
+}
+
+.main-content table.schedule .presenter {
+  color: #555;
+  width: 30%;
+}
+
+.main-content table.schedule tr.session td {
+  background: #f3f6fa;
+  color: #005baa;
+  font-weight: 700;
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding-top: 0.4rem;
+  padding-bottom: 0.4rem;
+}
+
+.main-content table.schedule tr.break td {
+  background: #f7f7f7;
+  color: #777;
+  font-style: italic;
+}
+
+.main-content table.schedule tr.keynote td {
+  background: #e8f0fb;
+}
+
+.main-content table.schedule tr.keynote td:first-child {
+  box-shadow: inset 4px 0 0 #005baa;
+}
+
+.main-content table.schedule .keynote-label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: #005baa;
+}
+
+.main-content ol.posters li {
+  margin-bottom: 0.5rem;
+}
+
+.main-content ol.posters .authors {
+  display: block;
+  color: #555;
+  font-style: italic;
+}
+
+@media screen and (max-width: 640px) {
+  .main-content table.schedule {
+    font-size: 0.85rem;
+  }
+
+  .main-content table.schedule th,
+  .main-content table.schedule td {
+    padding: 0.45rem 0.5rem;
+  }
+}
