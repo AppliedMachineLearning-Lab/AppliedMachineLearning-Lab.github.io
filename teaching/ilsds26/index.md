@@ -77,6 +77,7 @@ Practical Examples will serve as a capstone to the course, where students will e
 ### Lecture+
 
 - [PyTorch](https://github.com/AppliedMachineLearning-Lab/ilsds_WS2026/raw/refs/heads/main/ILSDS_WS26_Lecture_Plus_PyTorch.zip)
+- [Introduction to NLP](https://github.com/AppliedMachineLearning-Lab/ilsds_WS2026/raw/refs/heads/main/ILSDS_WS26_Lecture_Plus_NLPIntro.pdf.zip)
 
 ### Assignments
 
