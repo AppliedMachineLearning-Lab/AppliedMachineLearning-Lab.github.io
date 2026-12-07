@@ -29,6 +29,18 @@
   url: "https://doi.org/10.1007/978-3-031-99402-9"
   dblp: ""
   oa_url: "https://publica.fraunhofer.de/entities/publication/e7b9ef5f-1bbe-4648-9ff2-a59971a5e9ec"
+- key: "journals/apin/SchmidtKNS26"
+  title: "Systematic optimization of a hybrid text-nutrient retrieval pipeline for food product matching"
+  authors:
+    - "Svetlana Schmidt"
+    - "Linda Klasen"
+    - "Ute Nöthlings"
+    - "Rafet Sifa"
+  year: 2026
+  venue: "Appl. Intell."
+  type: "article"
+  url: "https://doi.org/10.1007/S10489-026-07579-2"
+  dblp: "https://dblp.org/db/journals/apin/apin56.html#SchmidtKNS26"
 - key: "conf/cig/SchneiderFAUBHS26"
   title: "BehaviorFormer: Discovering Behavioral Patterns via Clusterable Next-Token Prediction"
   authors:
