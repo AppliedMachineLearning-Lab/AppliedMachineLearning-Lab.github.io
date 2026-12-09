@@ -35,6 +35,7 @@ Lectures will take place every Wednesday 16:00-17:30 at lecture hall 1.002 (Hör
 - Lecture 04: [ZIP Download](https://github.com/AppliedMachineLearning-Lab/mining_media_data_I_WS26/blob/main/MMDI_04_LatentPatternMiningI_WS26.zip)
 - Lecture 05: [ZIP Download](https://github.com/AppliedMachineLearning-Lab/mining_media_data_I_WS26/blob/main/MMDI_05_LatentPatternMiningII_WS26.zip)
 - Lecture 06: [ZIP Download](https://github.com/AppliedMachineLearning-Lab/mining_media_data_I_WS26/blob/main/MMDI_06_LatentPatternMiningIII_WS26.zip)
+- Lecture 07: [ZIP Download](https://github.com/AppliedMachineLearning-Lab/mining_media_data_I_WS26/blob/main/MMDI_07_OutlierAnalysis_WS26.zip)
     
 ## Assignments
 - Assignment 01: [ZIP Download](https://github.com/AppliedMachineLearning-Lab/mining_media_data_I_WS26/blob/main/MMDI_Assignment_01_WS26.zip)
