@@ -20,4 +20,4 @@ Farizeh Aldabbas, Manuela Bergau, [Armin Berger](arminberger/), [Muskaan Chopra]
 
 ## Student Assistants
 
-Muhammad Ibrahim Afsar Khan, Mai Nguyen Nhat, Tobias Schneider
+Khasha Alavi, Muhammad Ibrahim Afsar Khan, Mai Nguyen Nhat, Tobias Schneider
