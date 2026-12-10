@@ -37,11 +37,11 @@ All times are local time in Phoenix (MST, UTC−7).
     <tr><td class="time">14:50–15:10</td><td>Your MCP Servers Die Every Time the CLI Exits: Inside MCP Pacemaker’s Supervised Bridge</td><td class="presenter">Girish Konda</td></tr>
     <tr><td class="time">15:10–15:30</td><td>Closing Remarks</td><td class="presenter">Rafet Sifa</td></tr>
     <tr class="break"><td class="time">15:30–16:00</td><td colspan="2">Coffee Break</td></tr>
-    <tr><td class="time">16:00–17:30</td><td colspan="2"><a href="#online-poster-session">Online Poster Session</a> (see below)</td></tr>
+    <tr><td class="time">16:00–17:30</td><td colspan="2"><a href="#online-presentation-session">Online Presentation Session</a> (see below)</td></tr>
   </tbody>
 </table>
 
-### Online Poster Session
+### Online Presentation Session
 
 16:00–17:30
 
