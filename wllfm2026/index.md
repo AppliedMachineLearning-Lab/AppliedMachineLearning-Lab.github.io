@@ -27,9 +27,8 @@ All times are local time in Phoenix (MST, UTC−7).
     <tr class="break"><td class="time">10:00–10:30</td><td colspan="2">Coffee Break</td></tr>
     <tr class="keynote"><td class="time">10:30–11:00</td><td><span class="keynote-label">KEYNOTE</span><strong>Multimodal Foundation Models in Clinical Practice</strong></td><td class="presenter">Imon Banerjee (Arizona State University)</td></tr>
     <tr><td class="time">11:00–11:20</td><td>Rethinking Embedding-Based LLM Routing</td><td class="presenter">Giuseppe Coviello and Srimat T. Chakradhar</td></tr>
-    <tr><td class="time">11:20–11:40</td><td>Phantom Headroom: Single-Draw Oracles Overstate the Ceiling of LLM Routers</td><td class="presenter">Kailash Thiyagarajan and Saumya Srivastava</td></tr>
-    <tr><td class="time">11:40–12:00</td><td>Routing by Block Summaries Can Miss High-Scoring Keys in Compressed Sparse Attention</td><td class="presenter">Jin Kang and Lin Tian</td></tr>
-    <tr class="break"><td class="time">12:00–13:30</td><td colspan="2">Lunch</td></tr>
+    <tr><td class="time">11:20–11:40</td><td>Routing by Block Summaries Can Miss High-Scoring Keys in Compressed Sparse Attention</td><td class="presenter">Jin Kang and Lin Tian</td></tr>
+    <tr class="break"><td class="time">11:40–13:30</td><td colspan="2">Lunch</td></tr>
     <tr class="session"><td colspan="3">Afternoon Session</td></tr>
     <tr><td class="time">13:30–13:50</td><td>WeatherCastLLM: A Benchmark for Weather-Informed Decision-Making in Large Language Models</td><td class="presenter">Khawja Imran Masud, Mohammed Aledhari, and Sahara Ali</td></tr>
     <tr><td class="time">13:50–14:10</td><td>Who Wrote This? LLM Judges Encode Authorship Without a Detectable Sense of Self</td><td class="presenter">Adrian Erlikhman, Michael Tarekegn, and Philo Juang</td></tr>
@@ -67,6 +66,7 @@ All times are local time in Phoenix (MST, UTC−7).
   <li>Measuring Moral Disagreement Between AI Assistants<span class="authors">Misam Abbas</span></li>
   <li>Evaluating the Ability of Inference-Time Strategy Routers to Recover Oracle Headroom<span class="authors">Jacques zachary Ikoo, Bernice Leung Hoi Tung, and Thiago Barata Reis</span></li>
   <li>Distinguishing Abstraction from Withholding in LLM Agent Privacy Evaluation<span class="authors">Yang YiKai, Huang PeiCing, Chen CiSiang, Ku ChanTung, and Kang Yihuang</span></li>
+  <li>Phantom Headroom: Single-Draw Oracles Overstate the Ceiling of LLM Routers<span class="authors">Kailash Thiyagarajan and Saumya Srivastava</span></li>
 </ol>
 
 ## About
