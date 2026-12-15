@@ -45,6 +45,10 @@ All times are local time in Phoenix (MST, UTC−7).
 
 16:00–17:30
 
+Videos of all online papers are available on the [**BigData 2026 video platform**](https://events.rdmobile.com/Events/Details/20720). Scan the QR code below to go straight to the online videos.
+
+<p style="text-align: center;"><a href="https://events.rdmobile.com/Events/Details/20720"><img src="{{ site.baseurl }}/assets/wllfm2026-videos-qr.svg" alt="QR code linking to the BigData 2026 video platform" style="width: 180px; height: 180px;"></a></p>
+
 <ol class="posters">
   <li>Harnesses That Improve Themselves: A Unifying Framework for Self-Improving Agent Harnesses<span class="authors">Deep Shah and Nehal Kathrotia</span></li>
   <li>Dice Rolls by Chat Models Depend on Who Needs the Result<span class="authors">Dhruv Bhatnagar</span></li>
