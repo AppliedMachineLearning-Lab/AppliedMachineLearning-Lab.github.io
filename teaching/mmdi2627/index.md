@@ -23,8 +23,8 @@ Lectures will take place every Wednesday 16:00-17:30 at lecture hall 1.002 (Hör
 |                         | 30. Dec | No Lecure                   |
 |                         | 06. Jan | No Lecure                   |
 |              Lecture 9  | 13. Jan | Predictive Data Mining II   |
-|   Assignment/Lecture 10 | 20. Jan | Predictive Data Mining III  |
-|              Lecture 11 | 27. Jan | Recap                       |
+|                         | 20. Jan |No Lecure                    |
+|   Assignment/Lecture 10 | 27. Jan | AA+Grokking/Recap           |
 |              Exam 1     | 24. Feb | First take                  |
 |              Exam 2     | 31. Mar | Second take                 |
 
@@ -36,6 +36,7 @@ Lectures will take place every Wednesday 16:00-17:30 at lecture hall 1.002 (Hör
 - Lecture 05: [ZIP Download](https://github.com/AppliedMachineLearning-Lab/mining_media_data_I_WS26/blob/main/MMDI_05_LatentPatternMiningII_WS26.zip)
 - Lecture 06: [ZIP Download](https://github.com/AppliedMachineLearning-Lab/mining_media_data_I_WS26/blob/main/MMDI_06_LatentPatternMiningIII_WS26.zip)
 - Lecture 07: [ZIP Download](https://github.com/AppliedMachineLearning-Lab/mining_media_data_I_WS26/blob/main/MMDI_07_OutlierAnalysis_WS26.zip)
+- Lecture 08: [ZIP Download](https://github.com/AppliedMachineLearning-Lab/mining_media_data_I_WS26/blob/main/MMDI_08_PredictiveDataMiningI_WS26.zip)
     
 ## Assignments
 - Assignment 01: [ZIP Download](https://github.com/AppliedMachineLearning-Lab/mining_media_data_I_WS26/blob/main/MMDI_Assignment_01_WS26.zip)
