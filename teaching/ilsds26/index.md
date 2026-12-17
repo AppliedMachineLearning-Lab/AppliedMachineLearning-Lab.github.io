@@ -9,6 +9,7 @@ description: Winter Semester 2026/2027
 
 ## News
 
+- **17/12/2026:** Assignment 3 is online. You can download it under [Assignments](#assignments). The submission deadline is 27.01.2027 at 20:59 (CET).
 - **03/12/2026:** The dataset for Assignment 2 is online. You can download it under [Assignments](#assignments).
 - **03/12/2026:** The Introduction to Machine Learning lecture slides have been updated. Please download the latest version under [Lecture Slides](#lecture-slides).
 - **26/11/2026:** The Lecture+ "Introduction to NLP" has been moved from 10.12.2026 to 03.12.2026. See the updated [Course Schedule](#course-schedule).
@@ -75,6 +76,7 @@ Practical Examples will serve as a capstone to the course, where students will e
 - [Introduction](https://github.com/AppliedMachineLearning-Lab/ilsds_WS2026/raw/refs/heads/main/ILSDS_WS26_Part_1_Intro.pdf.zip)
 - [Mathematical Cores (updated)](https://github.com/AppliedMachineLearning-Lab/ilsds_WS2026/raw/refs/heads/main/ILSDS_WS26_Part_2_MathCores.pdf.zip)
 - [Introduction to Machine Learning (updated)](https://github.com/AppliedMachineLearning-Lab/ilsds_WS2026/raw/refs/heads/main/ILSDS_WS26_Part_3_MachineLearningIntro.pdf.zip)
+- [Transformers](https://github.com/AppliedMachineLearning-Lab/ilsds_WS2026/raw/refs/heads/main/ILSDS_WS26_Part_4_Transformers.pdf.zip)
 
 ### Lecture+
 
@@ -87,3 +89,5 @@ Practical Examples will serve as a capstone to the course, where students will e
     - [Dataset: Train_Face_Data_Sample](https://github.com/AppliedMachineLearning-Lab/ilsds_WS2026/raw/refs/heads/main/Train_Face_Data_Sample.zip)
 - [Assignment 2](https://github.com/AppliedMachineLearning-Lab/ilsds_WS2026/raw/refs/heads/main/Assignment_2_ILSDS_WS26.pdf.zip)
     - [Dataset: Train_Face_Retrieval_and_Profiling](https://github.com/AppliedMachineLearning-Lab/ilsds_WS2026/raw/refs/heads/main/Train_Face_Retrieval_and_Profiling.zip)
+    - [Solutions: Part 1](https://github.com/AppliedMachineLearning-Lab/ilsds_WS2026/raw/refs/heads/main/Assignment_2_Part_1_Solutions_ILSDS_WS26.pdf.zip)
+- [Assignment 3](https://github.com/AppliedMachineLearning-Lab/ilsds_WS2026/raw/refs/heads/main/Assignment_3_ILSDS_WS26.pdf.zip)
